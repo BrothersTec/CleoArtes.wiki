@@ -1,6 +1,6 @@
 ## Cleo & Artes
 
-* [Inicio]()
+* [Inicio](https://github.com/BrothersTec/CleoArtes/wiki)
 
 ------------------------------------------
 
