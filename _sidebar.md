@@ -1,12 +1,10 @@
-***
-* [Inicio]()
-***
-
 ## Cleo & Artes
+
+* [Inicio]()
 
 ------------------------------------------
 
-# Documentação do Sistema
+## Documentação do Sistema
 
 ------------------------------------------
 
