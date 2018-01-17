@@ -3,8 +3,6 @@
 | 15/01/2018 | 0.1 | Criação do Documento | Lucas S. |
 | 17/01/2018 | 0.2 | Escrita do Plano de Elicitação | Lucas S. |
 
-## Índice
-
 ## 1. Plano de Elicitação de Requisitos
 
 A elicitação de requisitos deste sistema será feita de acordo com 6 passos.
