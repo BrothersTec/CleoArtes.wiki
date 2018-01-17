@@ -10,7 +10,7 @@
 
 ## Elicitação de Requisitos
 
-* [Plano de Elicitação]()
+* [Plano de Elicitação](https://github.com/BrothersTec/CleoArtes/wiki/plano-de-elicitacao)
 
 ### Técnicas Aplicadas
 
