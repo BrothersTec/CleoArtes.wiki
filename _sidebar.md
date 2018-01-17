@@ -12,10 +12,8 @@
 
 * [Plano de Elicitação](https://github.com/BrothersTec/CleoArtes/wiki/plano-de-elicitacao)
 
-### Técnicas Aplicadas
+### Aplicações do Plano de Elicitação
 
-* [Richpicture]()
-* [Brainstorming]()
-* [Introspecção]()
+* [Elicitação 1.0]()
 
 
