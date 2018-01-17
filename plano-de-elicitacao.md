@@ -20,27 +20,27 @@ Vale ressaltar que tal processo pode ser repetido n vezes dependendo das necessi
 
 ### 1.1 Especificação dos Passos
 
-**1º Passo:**
+**1º Passo:**  
 Brainstorming Inicial: aqui deverá ser realizado um brainstorming procurando organizar todos os principais requisitos
 do sistema como também os atores e papéis encontrados dentro do próprio.
 
-**2º Passo:**
+**2º Passo:**  
 Elaboração de um Richpicture: neste momento, utilizando-se do resultado do Brainstorming Inicial, deverá ser feito um Richpicture
 geral do sistema a ser implementado visando encontrar dos requisitos mais importantes até os de menor relevância.
 
-**3º Passo:**
+**3º Passo:**  
 Brainstorming de Resolução do Richpicture: este passo visa encontrar as melhores soluções técnicas para a implementação de cada
 requisito (do mais importante até o de menor relevância) encontrados no Richpicture.
 
-**4º Passo:**
+**4º Passo:**  
 Introspecção: visando encontrar mais requisitos do sistema nesta etapa deve-se realizar uma introspecção. Em tal introspecção
 deve-se procurar entender as necessidades da administração do sistema quanto do cliente do próprio. No final deve haver um documento
 detalhado de toda a introspecção.
 
-**5º Passo:**
+**5º Passo:**  
 Coleta de Requisitos: Nesta etapada deve-se buscar em todos os documentos até aqui elaborados todos os requisitos do sistema.
 Como resultado dessa etapa deve ser entregue o Backlog do Projeto.
 
-**6º Passo:**
+**6º Passo:**  
 Priorização dos Requisitos Encontrados: Nesta ultima etapa da elicitação deve-se aplicar sobre o Backlog do Projeto a técnica de
 priorização de requisitos MoSCoW.
