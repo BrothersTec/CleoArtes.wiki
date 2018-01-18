@@ -4,10 +4,6 @@
 
 ------------------------------------------
 
-## Documentação do Sistema
-
-------------------------------------------
-
 ## Elicitação de Requisitos
 
 * [Plano de Elicitação](https://github.com/BrothersTec/CleoArtes/wiki/plano-de-elicitacao)
