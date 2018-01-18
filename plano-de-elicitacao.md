@@ -36,7 +36,7 @@ deve-se procurar entender as necessidades da administração do sistema quanto d
 detalhado de toda a introspecção.
 
 **5º Passo:**  
-Coleta de Requisitos: Nesta etapada deve-se buscar em todos os documentos até aqui elaborados todos os requisitos do sistema.
+Coleta de Requisitos: Nesta etapa deve-se buscar em todos os documentos até aqui elaborados todos os requisitos do sistema.
 Como resultado dessa etapa deve ser entregue o Backlog do Projeto.
 
 **6º Passo:**  
