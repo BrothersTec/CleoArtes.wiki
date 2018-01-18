@@ -11,6 +11,8 @@
 
 ### 1.2 Personas
 
+------------------------------------------------------
+
 * Administrador  
 
 **Mariana**, a Administradora do site Cléo & Artes  
@@ -23,6 +25,8 @@
 **Objetivos:** Divulgar bem seus serviços e produtos como também gerencia-los de uma forma otimizada.  
 **Como minha empresa pode ajudá-la:** Oferecer um sistema organizado e de fácil aprendizagem para que Mariana possa sanar suas necessidades.  
 
+------------------------------------------------------
+
 * Cliente
 
 **Marta**, a Cliente da Cléo & Artes  
@@ -34,6 +38,8 @@
 **Mídias:** Facebook e Whatsapp  
 **Objetivos:** Contratar um serviço de ornamentação da festa de sua filha.  
 **Como minha empresa pode ajudá-la:** Apresentar via site os produtos e serviços da Cléo & Artes para que assim ela possa fazer um contrato com Mariana.  
+
+------------------------------------------------------
 
 ### 1.3 Fluxos e Necessidades  
 
