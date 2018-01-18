@@ -2,7 +2,7 @@
 |------------|--------|-----------------------------|------------------|
 |  15/01/2018    |  0.1  |  Brainstorming Inicial    | Cléube Freitas e Lucas S. |
 
-## 1.0 Brainstorming Inicial
+## 1. Brainstorming Inicial 1.0
 
 ### 1.1 Papéis:
 
