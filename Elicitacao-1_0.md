@@ -1,6 +1,6 @@
 ## Elicitação de Requisitos Cléo & Artes 1.0
 
-[Brainstorming Inicial]()  
+[Brainstorming Inicial](https://github.com/BrothersTec/CleoArtes/wiki/Brainstorming-Inicial-1_0)  
 [Elaboração de Rich Picture](https://github.com/BrothersTec/CleoArtes/wiki/Richpicture-Elicitacao-1_0)  
 [Brainstorming de Resolução de Rich Picture]()  
 [Introspecção]()  
