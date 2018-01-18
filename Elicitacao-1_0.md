@@ -2,7 +2,7 @@
 
 [Brainstorming Inicial](https://github.com/BrothersTec/CleoArtes/wiki/Brainstorming-Inicial-1_0)  
 [Elaboração de Rich Picture](https://github.com/BrothersTec/CleoArtes/wiki/Richpicture-Elicitacao-1_0)  
-[Brainstorming de Resolução de Rich Picture]()  
+[Brainstorming de Resolução de Rich Picture](https://github.com/BrothersTec/CleoArtes/wiki/Brainstorming-de-Resolu%C3%A7%C3%A3o-de-Rich-Picture-1_0)  
 [Introspecção]()  
 [Coleta de Requisitos]()  
 [Priorização dos Requisitos Encontrados]()   
