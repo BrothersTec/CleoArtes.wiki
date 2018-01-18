@@ -29,3 +29,5 @@
 * Administrador fazer reserva de estoque
 * Gerar contrato
 * Cadastro de administrador via console
+
+Foram aqui listados todos os pontos levantados no Brainstorming. Tais pontos serão considerados no momento de coleta de requisitos.
