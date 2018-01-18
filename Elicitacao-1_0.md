@@ -1,0 +1,7 @@
+[Brainstorming Inicial]()  
+[Elaboração de um Richpicture]()  
+[Brainstorming de Resolução do Richpicture]()  
+[Introspecção]()  
+[Coleta de Requisitos]()  
+[Priorização dos Requisitos Encontrados]()   
+[Novos Requisitos Adicionados ao Backlog]()  
