@@ -8,8 +8,8 @@
 A elicitação de requisitos deste sistema será feita de acordo com 6 passos.
 
 * 1º - Brainstorming Inicial
-* 2º - Elaboração de um Richpicture
-* 3º - Brainstorming de Resolução do Richpicture
+* 2º - Elaboração de um Rich Picture
+* 3º - Brainstorming de Resolução do Rich Picture
 * 4º - Introspecção
 * 5º - Coleta de Requisitos
 * 6º - Priorização dos Requisitos Encontrados
@@ -23,12 +23,12 @@ Brainstorming Inicial: aqui deverá ser realizado um brainstorming procurando or
 do sistema como também os atores e papéis encontrados dentro do próprio.
 
 **2º Passo:**  
-Elaboração de um Richpicture: neste momento, utilizando-se do resultado do Brainstorming Inicial, deverá ser feito um Richpicture
+Elaboração de um Rich Picture: neste momento, utilizando-se do resultado do Brainstorming Inicial, deverá ser feito um Rich Picture
 geral do sistema a ser implementado visando encontrar dos requisitos mais importantes até os de menor relevância.
 
 **3º Passo:**  
-Brainstorming de Resolução do Richpicture: este passo visa encontrar as melhores soluções técnicas para a implementação de cada
-requisito (do mais importante até o de menor relevância) encontrados no Richpicture.
+Brainstorming de Resolução do Rich Picture: este passo visa encontrar as melhores soluções técnicas para a implementação de cada
+requisito (do mais importante até o de menor relevância) encontrados no Rich Picture.
 
 **4º Passo:**  
 Introspecção: visando encontrar mais requisitos do sistema nesta etapa deve-se realizar uma introspecção. Em tal introspecção
