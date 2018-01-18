@@ -14,6 +14,6 @@
 
 ### Aplicações do Plano de Elicitação
 
-* [Elicitação 1.0]()
+* [Elicitação 1.0](https://github.com/BrothersTec/CleoArtes/wiki/Elicitacao-1_0)
 
 
