@@ -1,12 +1,12 @@
 | Data | Versão | Descrição | Autor |
 |----------|-----------------|---------------------|-----------|
-| 19/01/2018 | 0.1 | Criação do Documento | Lucas S. |
+| 27/02/2018 | 0.1 | Criação do Documento | Lucas S. |
 
 # Coleta de Requisitos 1.0
 
 ## Requisitos e Origens
 
-| ID | Requisito |  Brainstorming Inicial 1.0 | Richpicture 1.0 | Brainstorming de Resolução de Richpicture 1.0 |
+| ID | Requisito |  [Brainstorming Inicial 1.0](https://github.com/BrothersTec/CleoArtes/wiki/Brainstorming-Inicial-1_0) | Richpicture 1.0 | Brainstorming de Resolução de Richpicture 1.0 |
 |-------|----------------------------------------------------------------------------|-----------|-----------|-----------|
 | 01 | gerenciar produtos | :white_check_mark: | - | - |
 | 02 | divulgar produtos | :white_check_mark: | :white_check_mark: | - |
